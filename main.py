@@ -14,7 +14,7 @@ def main():
     # Write the ramen description - the deliverable
     deliverable = """# Corgi Astronaut Slurping Ramen in Zero Gravity
 
-A corgi astronaut floats in zero gravity, happily slurping a bowl of floating ramen noodles. The zero-g environment makes the noodles drift gently while the corgi enjoys a weightless dining experience. The ramen bowl itself also floats above the corgi, noodles spinning in lazy spirals around it. A second bowl of noodles hovers nearby, untouched.
+A corgi astronaut floats in zero gravity, happily slurping a bowl of floating ramen noodles. The zero-g environment makes the noodles drift gently while the corgi enjoys a weightless dining experience. The ramen bowl itself also floats above the corgi, noodles spinning in lazy spirals around it. A second bowl of noodles hovers nearby, untouched. One noodle trails upward in slow motion behind the corgi.
 
 """
 
